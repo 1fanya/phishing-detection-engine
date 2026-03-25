@@ -23,9 +23,8 @@ env/
 .DS_Store
 Thumbs.db
 
-# Model artifacts (regenerated via train.py)
+# Model artifacts (pkl is large, regenerated via train.py)
 models/*.pkl
-models/*.png
 
 # Dataset (regenerated via download_dataset.py)
 data/*.csv
